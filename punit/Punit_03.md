@@ -121,10 +121,13 @@ The caller will provide the hire date as input, and the function will return the
 
 ### Process 
 
-1. Calculate completed years of service.
-2. Determine completed 6-year cycles.
-3. Compute the 6-year anniversary date.
-4. Find the first Friday on or after the anniversary date.
+1. Calculate the employee's completed years of service to date.
+   - For example, if the hire date is 2005-06-01 and today's date is 2025-08-31, the employee has 20 years and 2 months of service.
+2. Calculate the employee's completed review cycles. Each review cycle is 6 years.
+   - For example, with 20 years and 2 months of service, the employee has completed 3 review cycles. The next one is the 4th review cycle.
+3. Calculate the date of the next review cycle.
+   - For example, the date of the employee's 4th review cycle is 24 years (6 years x 4 cycles) after the hire date of 2005-06-01 , which is 2029-06-01.
+4. Find the first Friday on or after the date of the next review cycle.
 
 ### Function Specification
 

@@ -38,7 +38,7 @@ select e.employee_id, e.first_name, e.salary , 0 as NEW_SALARY
 from employees e
 where rownum <2;
 ```
-    
+
 Ensure the value of the third column `NEW_SALARY` is 0. There should be only one row in the table. 
 
 Step 2.	Execute the following statements to create the `emp_salary_2` table.
@@ -61,8 +61,8 @@ Step 4. Write an anonymous PL/SQL block to merge rows from `emp_salary_2` to `em
    - Print out the number of updated rows after the merge is complete.  
 
 (Hint: Use MERGE statement and SQL cursor attribute)
-  
-## Practice 03 Write a worksheet to maintain table data
+
+## Practice 03: Write a worksheet to maintain table data
 
 Execute the following statements to prepare the tables `t1` and `t1_keep` for the practice:
 
